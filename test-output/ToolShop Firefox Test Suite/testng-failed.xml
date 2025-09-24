@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ToolShop Firefox Test Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <parameter name="browser" value="firefox"/>
+  <listeners>
+    <listener class-name="org.testng.reporters.EmailableReporter"/>
+  </listeners>
+  <test thread-count="5" name="Firefox End-to-End Test(failed)" verbose="2">
+    <parameter name="geckoDriverPath" value="C:\webdriver\geckodriver.exe"/>
+    <classes>
+      <class name="onlinetoolshop.EndToEndTest">
+        <methods>
+          <include name="closeBrowser"/>
+          <include name="initializeBrowser"/>
+          <include name="endToEndFlow"/>
+        </methods>
+      </class> <!-- onlinetoolshop.EndToEndTest -->
+    </classes>
+  </test> <!-- Firefox End-to-End Test(failed) -->
+</suite> <!-- Failed suite [ToolShop Firefox Test Suite] -->
